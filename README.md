@@ -6,7 +6,9 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
 ## Selected work
 
-- **[XView5](https://github.com/odinhaus/xview5-showcase)** — A browser-native MVVM framework built around declarative HTML, observable state and targeted DOM updates. [Architecture and interactive benchmarks](https://odinhaus.github.io/xview5-showcase/).
+- **[How 3,000 Lines of JavaScript Can Crush React (and a Few Other Popular Frontend Frameworks)](https://odinhaus.github.io/xview5-showcase/)**
+
+  *[XView5](https://github.com/odinhaus/xview5-showcase) — A commercially motivated approach to browser-native application architecture, with comparative benchmarks across six frontend frameworks.*
 
 ## Current interests
 
