@@ -10,6 +10,12 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
   *[XView5](https://github.com/odinhaus/xview5-showcase) — A commercially motivated approach to browser-native application architecture, with comparative benchmarks across six frontend frameworks.*
 
+## Computational Science & Applied Research
+
+- **[Can I tell what you're thinking by watching you move?](https://odinhaus.github.io/motion-analysis-showcase/)**
+
+  *[Motion Capture & Computer Vision](https://github.com/odinhaus/motion-analysis-showcase) — The first in a three-part series exploring computer vision, mathematical modeling of motion and behavioral pattern classification through interactive algorithm demonstrations.*
+
 ## Current interests
 
 - Browser-native application frameworks
