@@ -1,0 +1,21 @@
+# Hi, I'm Bill
+
+I architect and build software, lead engineering teams, and help turn complex business problems into working products.
+
+Much of my work involves finding simpler ways to solve complex problems. I enjoy working across product development, architecture and implementation.
+
+## Current interests
+
+- Browser-native application frameworks
+- Computer vision and local machine learning
+- Autonomous software engineering
+- Distributed systems and application integration
+- Performance engineering and computational efficiency
+
+## How I work
+
+I'm particularly interested in the intersection of software architecture, product development and emerging technologies, with an emphasis on simplicity, maintainability and measurable outcomes.
+
+## Writing
+
+I write about software architecture, applied AI and the changing economics of software development at [syliq.ai](https://syliq.ai).
