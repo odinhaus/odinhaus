@@ -18,6 +18,7 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
   - [Part I — Motion Capture & Computer Vision](https://odinhaus.github.io/motion-analysis-showcase/)
   - [Part II — Mathematical Modeling of Motion](https://odinhaus.github.io/motion-analysis-showcase/mathematical-modeling-of-motion.html)
+  - [Part III — Behavioral Analysis & Applied AI](https://odinhaus.github.io/motion-analysis-showcase/behavioral-analysis-and-applied-ai.html)
 
   [Showcase repository](https://github.com/odinhaus/motion-analysis-showcase)
 
