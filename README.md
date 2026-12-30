@@ -24,6 +24,14 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
   The underlying research collaboration began at Texas A&M University and continues at McGovern Medical School at UTHealth Houston, supporting research into cognitive decline, Alzheimer's disease and other forms of dementia.
 
+## Business Strategy & Operational Intelligence
+
+- **[If everyone is busy, why isn't the work moving?](https://odinhaus.github.io/osi-showcase/)**
+
+  *An operational consulting case study: using AI and mathematical modeling to uncover hidden workflow delays, challenge a hiring-first strategy and lead management change. Turnaround time fell from 30+ days to around 15, and the first month after implementation was a record revenue month.*
+
+  [Showcase repository](https://github.com/odinhaus/osi-showcase)
+
 ## Current interests
 
 - Browser-native application frameworks
