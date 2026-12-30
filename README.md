@@ -14,7 +14,12 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
 - **[Can I tell what you're thinking by watching you move?](https://odinhaus.github.io/motion-analysis-showcase/)**
 
-  *[Motion Capture & Computer Vision](https://github.com/odinhaus/motion-analysis-showcase) — The first in a three-part series exploring computer vision, mathematical modeling of motion and behavioral pattern classification through interactive algorithm demonstrations.*
+  *A three-part exploration of computer vision, mathematical modeling of motion and behavioral pattern classification through interactive algorithm demonstrations.*
+
+  - [Part I — Motion Capture & Computer Vision](https://odinhaus.github.io/motion-analysis-showcase/)
+  - [Part II — Mathematical Modeling of Motion](https://odinhaus.github.io/motion-analysis-showcase/mathematical-modeling-of-motion.html)
+
+  [Showcase repository](https://github.com/odinhaus/motion-analysis-showcase)
 
   The underlying research collaboration began at Texas A&M University and continues at McGovern Medical School at UTHealth Houston, supporting research into cognitive decline, Alzheimer's disease and other forms of dementia.
 
