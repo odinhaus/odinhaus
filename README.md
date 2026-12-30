@@ -4,7 +4,7 @@ I architect and build software, lead engineering teams, and help turn complex bu
 
 Much of my work involves finding simpler ways to solve complex problems. I enjoy working across product development, architecture and implementation.
 
-## Because I never liked transpiled JavaScript frameworks...
+## Because it doesn't need to be so hard...
 
 - **[How 3,000 Lines of JavaScript Can Crush React (and a Few Other Popular Frontend Frameworks)](https://odinhaus.github.io/xview5-showcase/)**
 
