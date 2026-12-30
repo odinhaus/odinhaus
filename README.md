@@ -32,6 +32,14 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
   [Showcase repository](https://github.com/odinhaus/osi-showcase)
 
+## AI & Autonomous Software Engineering
+
+- **[The hardest part of autonomous software engineering isn't writing code.](https://odinhaus.github.io/agentify-showcase/)**
+
+  *Agentify — a work in progress exploring functional discovery, semantic graphs, convergence, human oversight and the economics of autonomous engineering.*
+
+  [Showcase repository](https://github.com/odinhaus/agentify-showcase)
+
 ## Current interests
 
 - Browser-native application frameworks
