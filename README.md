@@ -40,17 +40,9 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
   [Showcase repository](https://github.com/odinhaus/agentify-showcase)
 
-## Current interests
-
-- Browser-native application frameworks
-- Computer vision and local machine learning
-- Autonomous software engineering
-- Distributed systems and application integration
-- Performance engineering and computational efficiency
-
 ## How I work
 
-I'm particularly interested in the intersection of software architecture, product development and emerging technologies, with an emphasis on simplicity, maintainability and measurable outcomes.
+I start with the problem, not the technology. I enjoy working across business strategy, product development and software engineering, finding simpler solutions to complex problems and measuring whether they actually work.
 
 ## Writing
 
