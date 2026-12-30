@@ -16,7 +16,7 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
   *[Motion Capture & Computer Vision](https://github.com/odinhaus/motion-analysis-showcase) — The first in a three-part series exploring computer vision, mathematical modeling of motion and behavioral pattern classification through interactive algorithm demonstrations.*
 
-  The underlying work was carried out in partnership with the University of Texas and Texas A&M Neurology.
+  The underlying work was carried out in partnership with UTHealth McGovern Medical School and Texas A&M Neurology.
 
 ## Current interests
 
