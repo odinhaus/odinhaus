@@ -16,7 +16,7 @@ Much of my work involves finding simpler ways to solve complex problems. I enjoy
 
   *[Motion Capture & Computer Vision](https://github.com/odinhaus/motion-analysis-showcase) — The first in a three-part series exploring computer vision, mathematical modeling of motion and behavioral pattern classification through interactive algorithm demonstrations.*
 
-  The underlying research collaboration began at Texas A&M University and continues at McGovern Medical School at UTHealth Houston.
+  The underlying research collaboration began at Texas A&M University and continues at McGovern Medical School at UTHealth Houston, supporting research into cognitive decline, Alzheimer's disease and other forms of dementia.
 
 ## Current interests
 
